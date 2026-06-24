@@ -1,0 +1,6 @@
+If we want to create a module of our own, we can making some steps:
+    1. Create a archive with a function like artists.py
+    2. Create a second archive with a function like artworks.py
+    3. Create a paste called museum and put the two archives inside.
+    4. Create a empty archive inside museum called __init__.py, so Python knows that museum is a package
+    5. Import museum or museum.artists or museum.artworks to use at other programs.
